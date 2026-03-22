@@ -1,0 +1,29 @@
+# 忽略缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 忽略虚拟环境
+.venv/
+venv/
+env/
+
+# 忽略浏览器数据（包含隐私）
+browser-data/
+
+# 忽略截图
+*.png
+
+# 忽略 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略日志
+*.log
